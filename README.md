@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/manyamgzp-crypto/leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manyamgzp-crypto/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/manyamgzp-crypto/leetcode/tree/master/0035-search-insert-position) |
+| [0136-single-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
