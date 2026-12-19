@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/manyamgzp-crypto/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/manyamgzp-crypto/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
+| [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/manyamgzp-crypto/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/manyamgzp-crypto/leetcode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
+| [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Bit Manipulation
 |  |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/manyamgzp-crypto/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/manyamgzp-crypto/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
+| [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -108,4 +111,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/manyamgzp-crypto/leetcode/tree/master/0048-rotate-image) |
+## Greedy
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
