@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manyamgzp-crypto/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0234-palindrome-linked-list](https://github.com/manyamgzp-crypto/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/manyamgzp-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/manyamgzp-crypto/leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Stack
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/manyamgzp-crypto/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/manyamgzp-crypto/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/manyamgzp-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
