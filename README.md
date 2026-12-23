@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/manyamgzp-crypto/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/manyamgzp-crypto/leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/manyamgzp-crypto/leetcode/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/manyamgzp-crypto/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/manyamgzp-crypto/leetcode/tree/master/0342-power-of-four) |
@@ -169,4 +170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/manyamgzp-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
