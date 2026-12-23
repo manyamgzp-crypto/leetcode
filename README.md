@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/manyamgzp-crypto/leetcode/tree/master/0704-binary-search) |
 | [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1572-matrix-diagonal-sum](https://github.com/manyamgzp-crypto/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Hash Table
 |  |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/manyamgzp-crypto/leetcode/tree/master/0048-rotate-image) |
+| [1572-matrix-diagonal-sum](https://github.com/manyamgzp-crypto/leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Greedy
 |  |
 | ------- |
