@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/manyamgzp-crypto/leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/manyamgzp-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/manyamgzp-crypto/leetcode/tree/master/0234-palindrome-linked-list) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Array
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/manyamgzp-crypto/leetcode/tree/master/0704-binary-search) |
 | [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Hash Table
 |  |
 | ------- |
@@ -158,4 +160,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/manyamgzp-crypto/leetcode/tree/master/0042-trapping-rain-water) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 <!---LeetCode Topics End-->
