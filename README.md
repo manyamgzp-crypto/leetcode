@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/manyamgzp-crypto/leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/manyamgzp-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/manyamgzp-crypto/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/manyamgzp-crypto/leetcode/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manyamgzp-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Array
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/manyamgzp-crypto/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/manyamgzp-crypto/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/manyamgzp-crypto/leetcode/tree/master/0283-move-zeroes) |
+| [0682-baseball-game](https://github.com/manyamgzp-crypto/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/manyamgzp-crypto/leetcode/tree/master/0704-binary-search) |
 | [0976-largest-perimeter-triangle](https://github.com/manyamgzp-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/manyamgzp-crypto/leetcode/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/manyamgzp-crypto/leetcode/tree/master/0682-baseball-game) |
 ## Number Theory
 |  |
 | ------- |
