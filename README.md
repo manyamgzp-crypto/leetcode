@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/manyamgzp-crypto/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/manyamgzp-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manyamgzp-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/manyamgzp-crypto/leetcode/tree/master/1544-make-the-string-great) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/manyamgzp-crypto/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Array
 |  |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/manyamgzp-crypto/leetcode/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/manyamgzp-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manyamgzp-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/manyamgzp-crypto/leetcode/tree/master/1544-make-the-string-great) |
 ## Divide and Conquer
 |  |
 | ------- |
