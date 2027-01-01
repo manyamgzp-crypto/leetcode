@@ -19,7 +19,7 @@ class Solution {
                     return false;
                 }
 
-                if(ch == ')' && st.peek() == '(') {
+                else if(ch == ')' && st.peek() == '(') {
                     st.pop();
                 }
                 else if(ch == '}' && st.peek() == '{') {
