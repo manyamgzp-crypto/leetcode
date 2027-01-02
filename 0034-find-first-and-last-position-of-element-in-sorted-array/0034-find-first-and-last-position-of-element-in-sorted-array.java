@@ -1,12 +1,10 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-       
-
 
         int first = -1;
         int last = -1;
 
-        // First position
+        // First occurrence
         int low = 0;
         int high = nums.length - 1;
 
@@ -26,7 +24,7 @@ class Solution {
             }
         }
 
-        // Last position
+        // Last occurrence
         low = 0;
         high = nums.length - 1;
 
@@ -49,5 +47,3 @@ class Solution {
         return new int[]{first, last};
     }
 }
- 
-    
