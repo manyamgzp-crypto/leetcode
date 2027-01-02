@@ -13,18 +13,20 @@ class Solution {
         if(head==null){
             return head;
         }
-        ListNode prev= head, cur= head.next;
+        ListNode prev= head; 
+        ListNode cur= head.next;
 
         while(cur!=null){
-            if(prev.val==cur.val){
-                prev.next=cur.next;
-                cur= cur.next;
-
-            }
-            else{
-                prev=cur;
-                cur=cur.next;
-            }
-        }return head;
+        if(prev.val==cur.val){
+            prev.next=cur.next;
+            cur= cur.next;
+        }
+        else{
+            prev= cur;
+            cur= cur.next;
+        }
+        }
+        return head;
     }
+
 }
